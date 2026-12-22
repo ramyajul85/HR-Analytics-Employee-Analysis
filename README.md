@@ -75,3 +75,13 @@ This project provided practical experience in Excel data preparation, PivotTable
 - Project Presentation
 
 *Note: Employee-level source data is not included in this public repository to protect personal information.*
+
+## Power BI Dashboard Screenshots
+
+### 1. HR Analytics – Employee Overview Dashboard
+
+![HR Analytics Employee Overview Dashboard](HR_Analytics_Employee_Overview_Dashboard.jpg)
+
+### 2. HR Analytics – Workforce Analysis Dashboard
+
+![HR Analytics Workforce Analysis Dashboard](HR_Analytics_Workforce_Analysis_Dashboard.jpg)
